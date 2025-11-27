@@ -1,0 +1,862 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brunello LV offers the best Italian dining in Summerlin, Las Vegas. Experience authentic pasta, seafood, and wine in Sun City. Reserve your table today.">
+    <title>Best Italian Summerlin | Brunello LV | Las Vegas, NV</title>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Brunello LV",
+      "image": [
+        "https://static.wixstatic.com/media/812a05_ef611f14adf348ff82bafc7cfbe425b1~mv2.jpg/v1/fill/w_344,h_566,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/812a05_ef611f14adf348ff82bafc7cfbe425b1~mv2.jpg",
+        "https://static.wixstatic.com/media/812a05_f83eaa7722104d299ec4668597c3900f~mv2.png/v1/crop/x_0,y_200,w_1080,h_652/fill/w_454,h_274,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Brunello%20(Instagram%20Post)_PNG.png",
+        "https://static.wixstatic.com/media/812a05_22a28065780342519b29e23edbf0c609~mv2.jpg/v1/fill/w_343,h_566,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/812a05_22a28065780342519b29e23edbf0c609~mv2.jpg"
+      ],
+      "url": "https://www.brunellolv.com/",
+      "telephone": "725-205-0259",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "9320 Sun City Blvd #101",
+        "addressLocality": "Las Vegas",
+        "addressRegion": "NV",
+        "postalCode": "89134",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 36.2238,
+        "longitude": -115.2974
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Las Vegas"
+      },
+      "servesCuisine": "Italian",
+      "priceRange": "$$",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "15:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "15:00",
+          "closes": "21:00"
+        }
+      ],
+      "paymentAccepted": "Cash, Credit Card",
+      "sameAs": [
+        "https://www.brunellolv.com/" 
+      ]
+    }
+    </script>
+
+    <style>
+        /* RESET & BASE STYLES */
+        :root {
+            /* Colors: Wine Red, Cream, Dark Charcoal, Gold Accent */
+            --primary: #800020; 
+            --primary-hover: #5a0016;
+            --secondary: #f9f7f2;
+            --accent: #d4af37;
+            --text-dark: #2c2c2c;
+            --text-light: #666666;
+            --white: #ffffff;
+            --border-radius: 4px;
+            --shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif; /* Serif for headings/elegance */
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+        }
+
+        /* FONTS & TYPOGRAPHY */
+        h1, h2, h3, h4 {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Clean sans-serif for headers */
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.2;
+        }
+
+        p, li {
+            font-family: 'Georgia', serif; /* Serif for body text readability */
+            font-size: 1.05rem;
+            color: var(--text-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: 0.3s;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* LAYOUT UTILITIES */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+
+        /* HEADER & NAVIGATION */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 60px; /* Adjusted for logo aspect ratio */
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-family: 'Helvetica Neue', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-dark);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-cta {
+            background-color: var(--primary);
+            color: var(--white) !important;
+            padding: 12px 24px;
+            border-radius: var(--border-radius);
+            transition: background 0.3s;
+        }
+
+        .nav-cta:hover {
+            background-color: var(--primary-hover);
+        }
+
+        /* HERO SECTION */
+        #hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://static.wixstatic.com/media/812a05_ef611f14adf348ff82bafc7cfbe425b1~mv2.jpg/v1/fill/w_344,h_566,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/812a05_ef611f14adf348ff82bafc7cfbe425b1~mv2.jpg');
+            background-size: cover;
+            background-position: center 20%;
+            color: var(--white);
+            padding: 120px 0;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero-badge {
+            background-color: var(--accent);
+            color: #000;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            font-family: sans-serif;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: var(--white);
+            font-family: 'Georgia', serif;
+            font-style: italic;
+        }
+
+        .hero-lead {
+            font-size: 1.3rem;
+            margin: 0 auto 40px;
+            opacity: 0.9;
+            color: #eee;
+            font-family: sans-serif;
+            font-weight: 300;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 16px 32px;
+            border-radius: var(--border-radius);
+            font-weight: bold;
+            text-align: center;
+            cursor: pointer;
+            border: none;
+            font-size: 1rem;
+            font-family: sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--white);
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border: 2px solid var(--white);
+            color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--white);
+            color: var(--primary);
+        }
+
+        .hero-info {
+            margin-top: 50px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            font-size: 1rem;
+            color: #ddd;
+            font-family: sans-serif;
+        }
+
+        /* ABOUT SECTION */
+        #about {
+            background-color: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-img {
+            position: relative;
+        }
+
+        .about-img img {
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .expect-card {
+            background: var(--secondary);
+            padding: 25px;
+            border-left: 5px solid var(--primary);
+            margin-top: 30px;
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+        }
+
+        .expect-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        /* SERVICES SECTION */
+        #services {
+            background-color: var(--secondary);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 35px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        /* WHY US SECTION */
+        #why-us {
+            background-color: var(--white);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .why-item {
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .why-item h4 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+
+        /* FAQ SECTION */
+        #faq {
+            background-color: var(--secondary);
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        details.faq-item {
+            background: var(--white);
+            margin-bottom: 15px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            overflow: hidden;
+            font-family: sans-serif;
+        }
+
+        summary {
+            padding: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--text-dark);
+            font-size: 1.1rem;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--primary);
+            font-weight: normal;
+        }
+
+        details[open] summary::after {
+            content: '-';
+        }
+
+        .faq-body {
+            padding: 0 25px 25px 25px;
+            color: var(--text-light);
+            border-top: 1px solid #f0f0f0;
+            font-family: 'Georgia', serif;
+        }
+
+        /* CONTACT SECTION */
+        #contact {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .contact-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 50px;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: var(--border-radius);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .contact-box h2 {
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .contact-box p {
+            color: #ddd;
+        }
+
+        .contact-details {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin: 40px 0;
+            font-family: sans-serif;
+        }
+
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .contact-item strong {
+            display: block;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            opacity: 0.7;
+            letter-spacing: 1px;
+        }
+
+        .phone-big {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--accent);
+            display: block;
+            margin: 20px 0;
+            font-family: 'Georgia', serif;
+        }
+
+        /* RELATED SEARCHES */
+        #related-searches {
+            background-color: var(--white);
+            padding: 50px 0;
+        }
+
+        .pills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .pill {
+            background-color: var(--secondary);
+            border: 1px solid #e0e0e0;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            transition: 0.2s;
+            font-family: sans-serif;
+        }
+
+        .pill:hover {
+            background-color: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #1a1a1a;
+            color: #999;
+            padding-top: 70px;
+            font-size: 0.95rem;
+            font-family: sans-serif;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr 2fr;
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-logo h3 {
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .footer-links h4 {
+            color: var(--white);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .footer-links ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            list-style: none;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+            text-decoration: underline;
+        }
+
+        .footer-map iframe {
+            width: 100%;
+            height: 250px;
+            border-radius: var(--border-radius);
+            filter: grayscale(100%);
+            transition: 0.3s;
+        }
+
+        .footer-map iframe:hover {
+            filter: grayscale(0%);
+        }
+
+        .copyright {
+            background-color: #111;
+            padding: 25px 0;
+            text-align: center;
+            border-top: 1px solid #333;
+        }
+        
+        .copyright a {
+            margin-left: 10px;
+            color: #777;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .nav-links { display: none; } /* Simplified mobile handling */
+            .logo { margin: 0 auto; }
+            header .container { justify-content: center; }
+            .about-grid, .footer-grid { grid-template-columns: 1fr; }
+            .hero-info { flex-direction: column; gap: 15px; }
+            .contact-details { flex-direction: column; gap: 25px; }
+            .hero-btns { flex-direction: column; width: 100%; }
+            .btn { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="#">
+                        <img src="https://static.wixstatic.com/media/812a05_f83eaa7722104d299ec4668597c3900f~mv2.png/v1/crop/x_0,y_200,w_1080,h_652/fill/w_454,h_274,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Brunello%20(Instagram%20Post)_PNG.png" alt="Brunello LV Logo">
+                    </a>
+                </div>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#services">Menu/Services</a>
+                    <a href="#why-us">Why Us</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#contact">Contact</a>
+                    <a href="tel:725-205-0259" class="nav-cta">Call (725) 205-0259</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container hero-content">
+                <span class="hero-badge">Summerlin, Las Vegas • Open Daily</span>
+                <h1>Best Italian Summerlin Dining Experience</h1>
+                <p class="hero-lead">Brunello LV is your destination for authentic Italian cuisine, handcrafted pasta, and a sophisticated atmosphere in Sun City Summerlin.</p>
+                
+                <div class="hero-btns">
+                    <a href="tel:725-205-0259" class="btn btn-primary">Call Now: 725-205-0259</a>
+                    <a href="#contact" class="btn btn-secondary">Reserve a Table</a>
+                </div>
+
+                <div class="hero-info">
+                    <span><i class="addr-icon">📍</i> 9320 Sun City Blvd #101, Las Vegas, NV</span>
+                    <span><i class="time-icon">⏰</i> Opens 3:00 PM Daily</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <div class="section-header" style="text-align: left; margin-bottom: 25px;">
+                            <h2>Authentic Italian in Summerlin</h2>
+                            <p>A sophisticated dining experience inspired by tradition.</p>
+                        </div>
+                        <p>Brunello LV is a premier Italian restaurant offering an authentic and sophisticated dining experience inspired by the rich culinary traditions of Italy. With a focus on high-quality ingredients, artisanal recipes, and exceptional hospitality, we bring the flavors of Italy to life in every dish.</p>
+                        <br>
+                        <p>Whether you're enjoying a romantic dinner, a celebratory gathering, or a casual lunch with friends, Brunello LV provides an elegant yet inviting atmosphere, blending modern sophistication with the warmth of traditional Italian dining in the heart of Sun City.</p>
+                        
+                        <div class="expect-card">
+                            <h3>What You Can Expect</h3>
+                            <p>Handcrafted pasta, wood-fired pizzas, perfectly aged meats, and a carefully curated wine selection designed to transport you to Italy.</p>
+                        </div>
+                    </div>
+                    <div class="about-img">
+                        <img src="https://static.wixstatic.com/media/812a05_22a28065780342519b29e23edbf0c609~mv2.jpg/v1/fill/w_343,h_566,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/812a05_22a28065780342519b29e23edbf0c609~mv2.jpg" alt="Fine Italian Dining Setting at Brunello LV">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Culinary Services</h2>
+                    <p>Delight your senses with our artisanal menu.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Handcrafted Pasta</h3>
+                        <p>Experience the texture and taste of fresh pasta made daily in our Summerlin kitchen, featuring classic regional sauces.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Wood-Fired Pizza</h3>
+                        <p>Our pizzas are baked to perfection with authentic dough and premium toppings, bringing a slice of Italy to Las Vegas.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Premium Seafood & Meats</h3>
+                        <p>We source only the finest cuts and freshest catch to create dishes that are rich in flavor and perfectly prepared.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Curated Wine List</h3>
+                        <p>Complement your meal with our extensive selection of Italian and international wines, chosen to pair perfectly with our cuisine.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Private Dining</h3>
+                        <p>Host your special events at Brunello LV. We offer catering and venue services for celebrations in Sun City.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Happy Hour</h3>
+                        <p>Join us for one of the best Happy Hours in Las Vegas, featuring signature cocktails and small plates in a relaxed setting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-us">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Choose Brunello LV?</h2>
+                    <p>We are dedicated to flavor, passion, and authenticity.</p>
+                </div>
+                <div class="why-grid">
+                    <div class="why-item">
+                        <h4>Authentic Flavors</h4>
+                        <p>We don't cut corners. Our recipes are rooted in Italian tradition, using imported ingredients to ensure genuine taste.</p>
+                    </div>
+                    <div class="why-item">
+                        <h4>Prime Summerlin Location</h4>
+                        <p>Conveniently located in Sun City, we are the local favorite for residents seeking high-end dining without the strip congestion.</p>
+                    </div>
+                    <div class="why-item">
+                        <h4>Exceptional Hospitality</h4>
+                        <p>Our attentive staff treats every guest like family, ensuring a memorable experience from the moment you walk through our doors.</p>
+                    </div>
+                    <div class="why-item">
+                        <h4>Elegant Atmosphere</h4>
+                        <p>We blend luxury with comfort, creating the perfect backdrop for romantic dates or family gatherings in Las Vegas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                <div class="faq-container">
+                    <details class="faq-item">
+                        <summary>Do I need a reservation?</summary>
+                        <div class="faq-body">
+                            <p>While we welcome walk-ins, reservations are highly recommended, especially on weekends, to ensure we can accommodate your party immediately.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What is the dress code?</summary>
+                        <div class="faq-body">
+                            <p>We recommend smart casual attire. We want you to feel comfortable while maintaining our sophisticated dining atmosphere.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Do you offer options for dietary restrictions?</summary>
+                        <div class="faq-body">
+                            <p>Yes, we offer vegetarian and gluten-sensitive options. Please inform your server of any allergies so our chefs can prepare your meal safely.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Where in Summerlin are you located?</summary>
+                        <div class="faq-body">
+                            <p>We are located at 9320 Sun City Blvd #101, Las Vegas, NV 89134, easily accessible for residents of Sun City and the greater Summerlin area.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Do you accommodate large groups or private events?</summary>
+                        <div class="faq-body">
+                            <p>Absolutely. We are a premier venue for celebrations. Please call us at 725-205-0259 to discuss menu options for large parties.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <div class="contact-box">
+                    <h2>Visit Brunello LV Today</h2>
+                    <p>Savor the true essence of Italian cuisine in a setting that exudes luxury and charm.</p>
+                    
+                    <a href="tel:725-205-0259" class="phone-big">725-205-0259</a>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Address</strong>
+                            <span>9320 Sun City Blvd #101<br>Las Vegas, NV 89134</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Hours</strong>
+                            <span>Sun-Th 3–8 PM<br>Fri-Sat 3–9 PM</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Payment</strong>
+                            <span>Cash, All Credit Cards</span>
+                        </div>
+                    </div>
+
+                    <a href="https://www.brunellolv.com/" class="btn btn-secondary">Visit Official Website</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="related-searches">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Popular Searches</h2>
+                </div>
+                <div class="pills-container">
+                    <span class="pill">Best Italian Summerlin</span>
+                    <span class="pill">Authentic Italian</span>
+                    <span class="pill">Restaurant Near Me</span>
+                    <span class="pill">Pizza Summerlin</span>
+                    <span class="pill">Pasta Summerlin</span>
+                    <span class="pill">Sun City Restaurants</span>
+                    <span class="pill">Centennial Italian</span>
+                    <span class="pill">Happy Hour Las Vegas</span>
+                    <span class="pill">Summerlin Event Venue</span>
+                    <span class="pill">Seafood Las Vegas</span>
+                    <span class="pill">Romantic Dinner Summerlin</span>
+                    <span class="pill">North Italian Cuisine</span>
+                    <span class="pill">Best Restaurant In Summerlin</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h3>Brunello LV</h3>
+                    <p>A premier Italian restaurant offering an authentic and sophisticated dining experience inspired by the rich culinary traditions of Italy.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Menu</a></li>
+                        <li><a href="#why-us">Why Us</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="https://www.brunellolv.com/">Official Site</a></li>
+                    </ul>
+                </div>
+                <div class="footer-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3219.1431247574073!2d-115.29832920000001!3d36.211715999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c89509257d7359%3A0xb4de70c6420a823f!2sBrunello%20LV!5e0!3m2!1sen!2s!4v1764229033483!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Brunello LV"></iframe>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Brunello LV. All Rights Reserved. | <a href="#contact">Contact Us</a> | <a href="https://www.brunellolv.com/">Google Profile</a></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
